@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">Why I Love You</h1>
+
+<div class="card">
+<p>
+• You’re the one who makes my heart feel alive.  
+• Your voice alone can calm everything inside me.  
+• You care in a way no one ever has.  
+• You fill spaces in me I didn’t even know were empty.  
+• You’re soft, kind, cute, strong in all the right ways.  
+• You make me want to be a better person.  
+• You’re my comfort. My peace. My Cocoh.  
+• I don’t want anyone else.  
+• Just you. Always you.
+</p>
+</div>
+
+<div class="nav">
+  <a class="button" href="final.html">Final Message</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

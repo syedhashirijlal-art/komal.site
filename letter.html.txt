@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">My Apology…</h1>
+
+<div class="card">
+<p>
+Komal… I don’t know how to explain the weight in my chest when I think about what I said.  
+It hurts because you’re the last person I ever wanted to push away.  
+I didn’t want to let you go, not even for a moment.  
+I only asked because I wanted to know if you still cared enough to stay.  
+
+But the moment the words left my mouth, I regretted it.  
+Truly. Fully. Deeply.  
+The idea of losing you scares me in ways I can’t even put into words.  
+
+You mean so much to me.  
+I love you more than I say.  
+Please… come back to me.
+</p>
+</div>
+
+<div class="nav">
+  <a class="button" href="reasons.html">Why I Love You</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

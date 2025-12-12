@@ -1,0 +1,24 @@
+/* MAGIC RAIN */
+function drop(symbol) {
+  const el = document.createElement("div");
+  el.classList.add("magic");
+  el.innerHTML = symbol;
+  el.style.left = Math.random() * 100 + "vw";
+  el.style.fontSize = (20 + Math.random() * 25) + "px";
+  el.style.animationDuration = 5 + Math.random() * 5 + "s";
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 9000);
+}
+
+setInterval(() => drop("🌸"), 300);
+setInterval(() => drop("✨"), 500);
+setInterval(() => drop("❄️"), 800);
+setInterval(() => drop("💗"), 1000);
+setInterval(() => drop("🌟"), 1200);
+
+/* MUSIC */
+function toggleMusic() {
+  const audio = document.getElementById("bgm");
+  if (audio.paused) audio.play();
+  else audio.pause();
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgm" loop>
+  <source src="YOUR-MP3-LINK.mp3" type="audio/mp3">
+</audio>
+
+<div class="music-btn" onclick="toggleMusic()">🎵</div>
+
+<h1 class="title">For My Komal (Cocoh) 💗</h1>
+
+<div class="card">
+  <p>Welcome to the little world I made for you…  
+  A tiny universe filled with everything I feel.</p>
+</div>
+
+<div class="nav">
+  <a class="button" href="letter.html">Open My Heart</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

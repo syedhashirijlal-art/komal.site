@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">My Last Words For You</h1>
+
+<div class="card">
+<p>
+Komal… I made this whole thing for you because  
+you matter to me more than anything.  
+My days feel empty without your voice.  
+My chest feels wrong without your presence.  
+I love you in ways I can barely explain.  
+And I mean it with everything in me.  
+</p>
+</div>
+
+<div class="big-heart">💗</div>
+
+<script>
+setTimeout(() => {
+  document.querySelector('.big-heart').style.display = "block";
+}, 2000)
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
